@@ -1,6 +1,6 @@
 # driven-damped-pendulum
 
-This project simulates a driven, damped pendulum using Newton's second law for the pendulum and an adaptive Runge-Kutta method. It begins with a simple simulation without the driving force and checks the accuracy of the model using energy before adding the driving force. It then demonstrates a model of periodic vs. chaotic behavior and uses Poincaré sections and a Bifurcation diagram to show the patterns in chaotic behavior. 
+This project simulates a driven, damped pendulum using Newton's second law for the pendulum and an adaptive Runge-Kutta method. It begins with a simple simulation without the driving force and checks the accuracy of the model using energy before adding the driving force. It then demonstrates a model of periodic vs. chaotic behavior and uses Poincaré sections and a Bifurcation diagram to show the period-doubling patterns in the behavior of the pendulum. 
 
 Relevant figures:
 
