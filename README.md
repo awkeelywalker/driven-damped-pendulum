@@ -19,7 +19,7 @@ periodic windows inside the chaotic region.
 <img width="2000" height="1200" alt="image" src="https://github.com/user-attachments/assets/dc6a1bc1-2df3-4521-b331-6fe92ccf6993" />
 
 ## Running the notebook
-pip install -r requirements.txt
+pip install -r requirements.txt       
 jupyter notebook driven_damped_pendulum.ipynb
 
 The bifurcation diagram takes a few minutes to compute.
