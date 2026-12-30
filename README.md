@@ -1,6 +1,6 @@
 # Chaos in a Driven Damped Pendulum
 
-This project simulates a driven, damped pendulum using Newton's second law for the pendulum and an adaptive Runge-Kutta method(SciPy's 'solve_ivp'). It begins with a simple simulation without the driving force and checks the model's accuracy using energy dissipation before adding the driving force. It then shows periodic vs. chaotic behavior and uses Poincaré sections and a Bifurcation diagram to illustrate the period-doubling patterns in the pendulum's behavior. 
+This project simulates a driven, damped pendulum using Newton's second law for the pendulum and an adaptive Runge-Kutta method(SciPy's 'solve_ivp'). It begins with a simple simulation without the driving force and checks the model's accuracy using energy dissipation before introducing the driving force. It then shows periodic vs. chaotic behavior and uses Poincaré sections and a Bifurcation diagram to illustrate the period-doubling patterns in the pendulum's behavior. 
 
 ## Key results
 With no damping, the total energy is conserved to within ~10⁻⁷ (relative error),
